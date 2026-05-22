@@ -1,0 +1,20 @@
+package contasBancarias;
+
+class ContaSalario extends ContaBancaria {
+    private String empresa;
+
+    public ContaSalario(String titular, String numeroConta, double saldo, String empresa) {
+        super(titular, numeroConta, saldo);
+        this.empresa = empresa;
+    }
+
+    public void receberSalario(double valor) {
+        depositar(valor);
+    }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.println("Empresa: " + empresa);
+    }
+}
